@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>THE LION HUNTER</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="google47c9c1017e180e8f" />
+  <meta name="description" content="The Lion Hunter – A jungle-themed portal for legal clarity, advocacy training, and nonstop discussion. Built for LDC students, designed for pride." />
+  <meta name="keywords" content="The Lion Hunter, Lion Hunter, legal education, LDC Uganda, advocacy, case summaries, jungle platform, Arthur Solutions" />
+  <meta property="og:title" content="The Lion Hunter" />
+  <meta property="og:description" content="Empowering the pride through immersive learning and nonstop discussion." />
+  <meta property="og:image" content="https://i.ibb.co/zVxt3D2Y/LDC-LEGAL-COMPANION.jpg" />
+  <link rel="icon" href="https://i.postimg.cc/k4QT4G8c/Lion.jpg?v=1" type="image/jpeg" sizes="any">
+  <link rel="shortcut icon" href="https://i.postimg.cc/k4QT4G8c/Lion.jpg?v=1" type="image/jpeg">
+  <link rel="apple-touch-icon" href="https://i.postimg.cc/k4QT4G8c/Lion.jpg?v=1">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KCLCFN2CV4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-KCLCFN2CV4');
+  </script>
+
+  <!-- Microsoft Clarity -->
+  <script>
+    (function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)}
+    ;t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i
+    ;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "srhjtupxnp");
+  </script>
+
+  <!-- Tailwind (chat only) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <style>
+    :root{
+      --brand:#0f3057;
+      --brand-light:#1a4a7a;
+      --brand2:#2e8bc0;
+      --brand2-light:#3a9cd6;
+      --ink:#0f172a;
+      --muted:#64748b;
+      --line:#e5e7eb;
+      --card:#ffffff;
+      --accent:#f59e0b;
+      --accent-light:#fbbf24;
+      --success:#10b981;
+      --danger:#ef4444;
+      --gradient-primary: linear-gradient(135deg, #0f3057 0%, #1a4a7a 50%, #2e8bc0 100%);
+      --gradient-accent: linear-gradient(135deg, #f59e0b 0%, #fbbf24 100%);
+      --gradient-card: linear-gradient(135deg, #ffffff 0%, #f8fafc 100%);
+      --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+      --shadow-md: 0 4px 12px rgba(0,0,0,0.08);
+      --shadow-lg: 0 10px 30px rgba(0,0,0,0.12);
+      --shadow-xl: 0 20px 50px rgba(0,0,0,0.15);
+    }
+
+    body { 
+      margin:0; 
+      font-family:'Poppins', sans-serif; 
+      background: linear-gradient(135deg, #f7f9fc 0%, #e3eef9 100%); 
+      color:#333; 
+      min-height: 100vh;
+    }
+
+    /* Header & Hero */
+    header { 
+      position:relative; 
+      text-align:center; 
+      background: var(--gradient-primary);
+      border-radius: 0 0 24px 24px;
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+    }
+
+    /* 🎞️ Hero slideshow */
+    .hero-container {
+      position: relative;
+      width: 100%;
+      height: 70vh;
+      max-height: 600px;
+      overflow: hidden;
+    }
+
+    header img#heroImg{
+      width:100%;
+      height:100%;
+      object-fit: cover;
+      transition:opacity .8s ease-in-out;
+      opacity:1;
+      display:block;
+    }
+    .hero-fade-out{ opacity:0; }
+    @media (prefers-reduced-motion: reduce){
+      header img#heroImg{ transition:none; }
+    }
+
+    .hero-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(15,48,87,0.9) 0%, transparent 100%);
+      padding: 40px 20px 20px;
+      color: white;
+      text-align: left;
+    }
+
+    .hero-title {
+      font-size: 2.5rem;
+      font-weight: 800;
+      margin: 0 0 10px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+    }
+
+    .hero-subtitle {
+      font-size: 1.2rem;
+      font-weight: 400;
+      margin: 0;
+      opacity: 0.9;
+      max-width: 600px;
+    }
+
+    /* Top alert */
+    #calendar-alert {
+      background: var(--gradient-accent);
+      color:#222; 
+      border-radius:16px; 
+      margin:20px auto; 
+      width:95%; 
+      max-width:1100px;
+      padding:16px 20px; 
+      font-size:1rem; 
+      font-weight:600;
+      box-shadow: var(--shadow-md);
+      display:flex; 
+      align-items:center; 
+      justify-content:space-between; 
+      gap:10px;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    #calendar-alert a {
+      background:#ffffff; 
+      color:#222; 
+      padding:10px 16px; 
+      text-decoration:none; 
+      border-radius:12px;
+      font-weight:700; 
+      box-shadow: var(--shadow-sm);
+      transition: all 0.2s ease;
+    }
+    #calendar-alert a:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    /* Navigation */
+    .menu-icon {
+      position:absolute; 
+      top:20px; 
+      right:20px; 
+      font-size:24px; 
+      color:#fff;
+      background: rgba(255,255,255,0.15); 
+      padding:12px; 
+      border-radius:12px; 
+      cursor:pointer; 
+      z-index:1001;
+      box-shadow: var(--shadow-md);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.2);
+      transition: all 0.2s ease;
+    }
+    .menu-icon:hover {
+      background: rgba(255,255,255,0.25);
+      transform: scale(1.05);
+    }
+
+    .nav-container {
+      position:fixed; 
+      top:0; 
+      right:-320px; 
+      width:320px; 
+      height:100%;
+      background: var(--gradient-primary); 
+      padding-top:80px; 
+      transition:right .4s ease;
+      box-shadow: var(--shadow-xl); 
+      z-index:1000;
+      backdrop-filter: blur(10px);
+    }
+    .nav-container.open { right:0; }
+    .nav-container a {
+      display:block; 
+      color:#fff; 
+      text-decoration:none; 
+      padding:1.2rem 1.5rem; 
+      font-weight:600;
+      border-bottom:1px solid rgba(255,255,255,.15);
+      transition: all 0.2s ease;
+      position: relative;
+      overflow: hidden;
+    }
+    .nav-container a:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      height: 100%;
+      width: 4px;
+      background: var(--accent);
+      transform: scaleY(0);
+      transition: transform 0.2s ease;
+    }
+    .nav-container a:hover { 
+      background:rgba(255,255,255,.1); 
+      padding-left: 2rem;
+    }
+    .nav-container a:hover:before {
+      transform: scaleY(1);
+    }
+
+    /* Login & Timetable */
+    .login-hero-btn,
+    .timetable-badge{
+      background: rgba(255,255,255,0.15);
+      color:#fff; 
+      padding:12px 16px; 
+      border-radius:16px; 
+      font-weight:700; 
+      font-size:14px;
+      display:inline-flex; 
+      gap:8px; 
+      align-items:center; 
+      box-shadow: var(--shadow-md);
+      border:1px solid rgba(255,255,255,.2); 
+      text-decoration:none; 
+      cursor:pointer; 
+      user-select:none;
+      backdrop-filter: blur(10px);
+      transition: all 0.2s ease;
+    }
+    .login-hero-btn:hover, .timetable-badge:hover { 
+      background: rgba(255,255,255,0.25);
+      transform: translateY(-2px);
+    }
+    .timetable-dot{ 
+      width:10px; 
+      height:10px; 
+      border-radius:50%; 
+      background:var(--accent); 
+      display:inline-block; 
+      box-shadow: 0 0 0 2px rgba(245,158,11,0.3);
+    }
+
+    .login-hero-btn{ 
+      position:absolute; 
+      top: 20px; 
+      left: 20px; 
+      z-index:1002; 
+    }
+    .timetable-wrap{ 
+      position:absolute; 
+      top: 70px; 
+      left: 20px; 
+      z-index:1002; 
+      font-family: 'Poppins', sans-serif; 
+    }
+    .timetable-pop{
+      position:absolute; 
+      margin-top:10px; 
+      width:320px; 
+      background:#ffffff;
+      border:1px solid #e5e7eb; 
+      border-radius:16px; 
+      box-shadow: var(--shadow-xl);
+      padding:16px; 
+      display:none;
+    }
+    .timetable-pop:before{
+      content:""; 
+      position:absolute; 
+      top:-8px; 
+      left:22px; 
+      width:14px; 
+      height:14px;
+      background:#fff; 
+      border-left:1px solid #e5e7eb; 
+      border-top:1px solid #e5e7eb; 
+      transform:rotate(45deg);
+    }
+    .timetable-pop h4{ 
+      margin:4px 8px 12px; 
+      font-size:16px; 
+      font-weight:800; 
+      color:#111827; 
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .timetable-pop h4:before {
+      content: "📅";
+    }
+    .timetable-list{ 
+      max-height:260px; 
+      overflow:auto; 
+      margin:0; 
+      padding:4px; 
+    }
+    .timetable-item{ 
+      display:flex; 
+      justify-content:space-between; 
+      align-items:center; 
+      gap:10px; 
+      padding:12px 10px; 
+      border-radius:12px; 
+      transition:background .15s ease; 
+      border: 1px solid transparent;
+    }
+    .timetable-item:hover{ 
+      background:#f9fafb; 
+      border-color: #e5e7eb;
+    }
+    .timetable-item span{ 
+      font-size:14px; 
+      color:#111827; 
+      font-weight:600; 
+    }
+    .timetable-item a{ 
+      font-size:12px; 
+      text-decoration:none; 
+      padding:8px 12px; 
+      border-radius:10px; 
+      background:var(--brand2); 
+      color:#fff; 
+      font-weight:700; 
+      transition: all 0.2s ease;
+    }
+    .timetable-item a:hover {
+      background: var(--brand2-light);
+      transform: translateY(-2px);
+    }
+
+    /* Main layout */
+    main { 
+      padding:40px 20px 20px; 
+      text-align:center; 
+      max-width:1200px; 
+      margin:0 auto; 
+    }
+
+    /* App grid (iPhone-like) */
+    .apps {
+      display:grid; 
+      gap:24px;
+      grid-template-columns:repeat(auto-fill, minmax(140px, 1fr));
+      padding:20px 0 10px;
+    }
+    @media (max-width: 900px){ 
+      .apps{ 
+        grid-template-columns:repeat(auto-fill, minmax(130px, 1fr)); 
+        gap:20px;
+      } 
+    }
+    @media (max-width: 600px){ 
+      .apps{ 
+        grid-template-columns:repeat(auto-fill, minmax(120px, 1fr)); 
+        gap:16px; 
+      } 
+    }
+    @media (max-width: 420px){ 
+      .apps{ 
+        grid-template-columns:repeat(auto-fill, minmax(110px, 1fr)); 
+        gap:14px; 
+      } 
+    }
+
+    .app { 
+      text-decoration:none; 
+      display:flex; 
+      flex-direction:column; 
+      align-items:center; 
+      gap:12px; 
+      transition: all 0.2s ease;
+    }
+    .app:hover {
+      transform: translateY(-5px);
+    }
+    .icon {
+      width:90px; 
+      height:90px; 
+      border-radius:24px;
+      display:grid; 
+      place-items:center; 
+      font-size:36px; 
+      color:#fff;
+      box-shadow: var(--shadow-lg), inset 0 0 0 1px rgba(255,255,255,.25);
+      transition: transform .15s ease, box-shadow .15s ease;
+      background: var(--gradient-primary);
+      position: relative;
+      overflow: hidden;
+    }
+    .icon:after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 50%;
+      background: linear-gradient(to bottom, rgba(255,255,255,0.2), transparent);
+    }
+    @media (max-width:420px){
+      .icon{ 
+        width:80px; 
+        height:80px; 
+        font-size:30px; 
+        border-radius:20px; 
+      }
+    }
+    .icon.alt1{ background:linear-gradient(135deg,#ef4444,#b91c1c);}
+    .icon.alt2{ background:linear-gradient(135deg,#f59e0b,#d97706);}
+    .icon.alt3{ background:linear-gradient(135deg,#10b981,#059669);}
+    .icon.alt4{ background:linear-gradient(135deg,#8b5cf6,#6d28d9);}
+    .icon.alt5{ background:linear-gradient(135deg,#ec4899,#db2777);}
+    .icon.alt6{ background:linear-gradient(135deg,#0ea5e9,#0369a1);}
+    .icon.alt7{ background:linear-gradient(135deg,#14b8a6,#0d9488);}
+    .icon.alt8{ background:linear-gradient(135deg,#eab308,#ca8a04);}
+    .icon.alt9{ background:linear-gradient(135deg,#475569,#334155);}
+    .icon.alt10{ background:linear-gradient(135deg,#f97316,#ea580c);}
+    .icon.alt11{ background:linear-gradient(135deg,#22c55e,#15803d);}
+    .icon.alt12{ background:linear-gradient(135deg,#a855f7,#7e22ce);}
+    .icon.alt13{ background:linear-gradient(135deg,#60a5fa,#2563eb);}
+    .app:active .icon{ 
+      transform:scale(.95); 
+      box-shadow: var(--shadow-md);
+    }
+    .label{ 
+      font-size:13px; 
+      line-height:1.2; 
+      color:#0f172a; 
+      text-align:center; 
+      width:100px; 
+      white-space:nowrap; 
+      overflow:hidden; 
+      text-overflow:ellipsis; 
+      font-weight:700; 
+    }
+    @media (max-width:420px){ 
+      .label{ 
+        width:90px; 
+        font-size:12px; 
+      } 
+    }
+
+    /* Calendar widget in grid */
+    .widget {
+      background:var(--card);
+      border:1px solid var(--line);
+      border-radius:20px;
+      box-shadow: var(--shadow-lg);
+      padding:20px;
+      display:flex; 
+      flex-direction:column; 
+      gap:16px; 
+      align-items:stretch; 
+      justify-content:space-between;
+      transition: all 0.3s ease;
+    }
+    .widget:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-xl);
+    }
+    .widget.calendar { 
+      grid-column: span 2; 
+      grid-row: span 2; 
+      background: var(--gradient-card);
+    }
+    @media (max-width:600px){ 
+      .widget.calendar{ 
+        grid-column: 1 / -1; 
+        grid-row:auto; 
+      } 
+    }
+    .w-head{ 
+      display:flex; 
+      align-items:center; 
+      justify-content:space-between; 
+      gap:8px; 
+    }
+    .w-title{ 
+      font-weight:800; 
+      color:var(--ink); 
+      font-size:16px; 
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .w-title:before {
+      content: "📅";
+    }
+    .w-badge{ 
+      font-size:12px; 
+      background:#eef6ff; 
+      color:#0b64c0; 
+      padding:6px 10px; 
+      border-radius:999px; 
+      border:1px solid #d8e9ff; 
+      font-weight: 700;
+    }
+    .w-date{ 
+      font-size:32px; 
+      font-weight:800; 
+      color:#0b64c0; 
+      letter-spacing:.5px; 
+      text-align: left;
+    }
+    .w-sub{ 
+      font-size:14px; 
+      color:var(--muted); 
+      margin-top:-4px; 
+      text-align: left;
+    }
+    .w-events{
+      font-size:13px; 
+      color:var(--ink);
+      display:flex; 
+      flex-direction:column; 
+      gap:12px;
+      max-height:200px; 
+      overflow:auto; 
+      padding-right:4px;
+    }
+    .ev{ 
+      display:flex; 
+      align-items:center; 
+      gap:12px; 
+      flex-wrap:wrap; 
+      padding: 8px 12px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      transition: all 0.2s ease;
+    }
+    .ev:hover {
+      background: #f8fafc;
+      border-color: #e5e7eb;
+    }
+    .ev-time{ 
+      min-width:80px; 
+      font-variant-numeric:tabular-nums; 
+      color:#0b64c0; 
+      font-weight:800; 
+      font-size: 12px;
+    }
+    .ev-title{ 
+      flex:1; 
+      font-weight: 600;
+    }
+    .ev-actions{ 
+      display:flex; 
+      gap:6px; 
+    }
+    .w-actions{ 
+      display:flex; 
+      gap:10px; 
+      flex-wrap:wrap; 
+      margin-top:8px; 
+    }
+
+    .btn { 
+      display:inline-flex; 
+      align-items:center; 
+      gap:8px; 
+      padding:10px 14px; 
+      border-radius:12px; 
+      background:var(--brand2); 
+      color:#fff; 
+      font-weight:800; 
+      text-decoration:none; 
+      border:1px solid #1e5f8a; 
+      font-size:13px; 
+      transition: all 0.2s ease;
+    }
+    .btn:hover{ 
+      background: var(--brand2-light);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      text-decoration:none; 
+    }
+    .btn.meet{ 
+      background:#16a34a; 
+      border-color:#15803d; 
+    }
+    .btn.meet::before{ content:"🎥"; }
+
+    .motto {
+      background: var(--gradient-card);
+      padding:2rem; 
+      margin:2rem auto 2rem; 
+      border-radius:20px;
+      font-size:1.1rem; 
+      font-weight:600; 
+      color:#0f3057; 
+      max-width:1100px;
+      box-shadow: var(--shadow-md);
+      border: 1px solid rgba(255,255,255,0.8);
+      text-align: center;
+      position: relative;
+    }
+    .motto:before {
+      content: """;
+      font-size: 4rem;
+      position: absolute;
+      top: 10px;
+      left: 20px;
+      opacity: 0.1;
+      color: var(--brand);
+    }
+    .motto h2 {
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    footer { 
+      background: var(--gradient-primary); 
+      color:#fff; 
+      text-align:center; 
+      padding:2rem 1rem; 
+      font-size:.9rem; 
+      margin-top: 40px;
+    }
+    footer:before {
+      content: "";
+      display: block;
+      height: 4px;
+      width: 100px;
+      background: var(--accent);
+      margin: 0 auto 20px;
+      border-radius: 2px;
+    }
+
+    /* Chat button effects */
+    @keyframes lion-dance { 
+      0%,100%{transform:translateY(0) rotate(0) scale(1)} 
+      25%{transform:translateY(-8px) rotate(-3deg) scale(1.05)} 
+      50%{transform:translateY(0) rotate(3deg) scale(1.02)} 
+      75%{transform:translateY(-4px) rotate(2deg) scale(1.04)} 
+    }
+    @keyframes lion-shake { 
+      0%,100%{transform:translateX(0) rotate(0)} 
+      15%,45%,75%{transform:translateX(-5px) rotate(-3deg)} 
+      30%,60%,90%{transform:translateX(5px) rotate(3deg)} 
+    }
+    .lion-dancing { animation: lion-dance 1.8s ease-in-out infinite alternate; }
+    .lion-stopped { animation:none !important; transform:none !important; }
+    .lion-shake { animation: lion-shake .5s ease-in-out 1; }
+
+    /* Mini agenda iframe styling (fallback) */
+    .mini-agenda { width:100%; height:160px; border:0; border-radius:12px; overflow:hidden; }
+
+    /* Loading animation */
+    .loading-pulse {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--brand2);
+      animation: pulse 1.5s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0% { transform: scale(0.8); opacity: 0.5; }
+      50% { transform: scale(1.2); opacity: 1; }
+      100% { transform: scale(0.8); opacity: 0.5; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Alert -->
+  <div id="calendar-alert">
+    <div>
+      <i class="fas fa-calendar-alt"></i> Check out for a discussion<br><small>Lion Hunt | Nonstop Discussions</small>
+    </div>
+    <a href="Discussions.html" rel="noopener">View Calendar <i class="fas fa-arrow-right"></i></a>
+  </div>
+
+  <header>
+    <div class="menu-icon" onclick="toggleMenu()" aria-label="Toggle menu">
+      <i class="fas fa-bars"></i>
+    </div>
+
+    <!-- 🎞️ Hero slideshow image -->
+    <div class="hero-container">
+      <img
+        id="heroImg"
+        src="https://i.ibb.co/zVxt3D2Y/LDC-LEGAL-COMPANION.jpg"
+        alt="LDC LEGAL COMPANION"
+        loading="eager"
+        decoding="async"
+        fetchpriority="high"
+      />
+      <div class="hero-overlay">
+        <h1 class="hero-title">THE LION HUNTER</h1>
+        <p class="hero-subtitle">Empowering the pride through immersive learning and nonstop discussion</p>
+      </div>
+    </div>
+
+    <!-- Login -->
+    <a href="login.html" class="login-hero-btn" id="login-hero-btn">
+      <i class="fas fa-user"></i> Login
+    </a>
+
+    <!-- Timetables -->
+    <div class="timetable-wrap" id="timetableWrap" aria-haspopup="true" aria-expanded="false">
+      <div class="timetable-badge" id="timetableBtn">
+        <span class="timetable-dot"></span>
+        Timetables
+      </div>
+      <div class="timetable-pop" id="timetablePop">
+        <h4>Weekly Timetables</h4>
+        <div class="timetable-list" id="timetableList"></div>
+      </div>
+    </div>
+  </header>
+
+  <nav id="navMenu" class="nav-container" aria-label="Primary">
+    <a href="laws.html"><i class="fas fa-gavel"></i> Laws</a>
+    <a href="Fullcases.html"><i class="fas fa-book"></i> All WK Cases</a>
+    <a href="caseslandone.html"><i class="fas fa-file-contract"></i> Case Summaries</a>
+    <a href="workshop.html"><i class="fas fa-tools"></i> Workshops</a>
+    <a href="Documents.html"><i class="fas fa-file-alt"></i> Documents</a>
+    <a href="IndividualAssessment.html"><i class="fas fa-pen-fancy"></i> I.A</a>
+    <a href="exams.html"><i class="fas fa-clipboard-check"></i> Exams</a>
+    <a href="oral-exams.html"><i class="fas fa-microphone"></i> Oral Exams</a>
+    <a href="category-b.html"><i class="fas fa-compass"></i> Category B</a>
+    <a href="trial-advocacy.html"><i class="fas fa-balance-scale"></i> Trial Advocacy</a>
+    <a href="audio.html"><i class="fas fa-headphones"></i> Audio</a>
+    <a href="Discussions.html"><i class="fas fa-comments"></i> Online Discussions</a>
+    <a href="barbites.html"><i class="fas fa-lion"></i> Bar Bites</a>
+    <a href="services.html"><i class="fas fa-user-tie"></i> Legal Services</a>
+  </nav>
+
+  <main>
+    <div class="apps" aria-label="App grid">
+
+      <!-- 🧩 Calendar widget -->
+      <div class="widget calendar" aria-label="Calendar widget">
+        <div class="w-head">
+          <div class="w-title">Today</div>
+          <div class="w-badge">Lion Hunt</div>
+        </div>
+        <div class="w-date" id="miniDate">—</div>
+        <div class="w-sub" id="miniDow">—</div>
+
+        <!-- Today's events appear here (list or iframe fallback) -->
+        <div class="w-events" id="miniEvents">
+          <div class="ev">
+            <span class="ev-time">--:--</span>
+            <span class="ev-title">Loading today's events <span class="loading-pulse"></span></span>
+          </div>
+        </div>
+
+        <div class="w-actions">
+          <a class="btn" href="Discussions.html" rel="noopener">
+            <i class="fas fa-users"></i> Join next session
+          </a>
+        </div>
+      </div>
+
+      <!-- Apps -->
+      <a class="app" href="laws.html"><div class="icon"><i class="fas fa-gavel"></i></div><span class="label">Laws</span></a>
+      <a class="app" href="Fullcases.html"><div class="icon alt1"><i class="fas fa-book"></i></div><span class="label">All WK Cases</span></a>
+      <a class="app" href="caseslandone.html"><div class="icon alt2"><i class="fas fa-file-contract"></i></div><span class="label">Case Summaries</span></a>
+      <a class="app" href="IndividualAssessment.html"><div class="icon alt3"><i class="fas fa-pen-fancy"></i></div><span class="label">I.A</span></a>
+      <a class="app" href="workshop.html"><div class="icon alt4"><i class="fas fa-tools"></i></div><span class="label">Workshops</span></a>
+      <a class="app" href="Documents.html"><div class="icon alt5"><i class="fas fa-file-alt"></i></div><span class="label">Documents</span></a>
+      <a class="app" href="exams.html"><div class="icon alt6"><i class="fas fa-clipboard-check"></i></div><span class="label">Exams</span></a>
+      <a class="app" href="oral-exams.html"><div class="icon alt7"><i class="fas fa-microphone"></i></div><span class="label">Oral Exams</span></a>
+      <a class="app" href="category-b.html"><div class="icon alt8"><i class="fas fa-compass"></i></div><span class="label">Category B</span></a>
+      <a class="app" href="trial-advocacy.html"><div class="icon alt9"><i class="fas fa-balance-scale"></i></div><span class="label">Trial Advocacy</span></a>
+      <a class="app" href="audio.html"><div class="icon alt10"><i class="fas fa-headphones"></i></div><span class="label">Audio</span></a>
+      <a class="app" href="barbites.html"><div class="icon alt11"><i class="fas fa-lion"></i></div><span class="label">Bar Bites</span></a>
+      <a class="app" href="Discussions.html"><div class="icon alt12"><i class="fas fa-comments"></i></div><span class="label">Discussions</span></a>
+      <a class="app" href="services.html"><div class="icon alt13"><i class="fas fa-user-tie"></i></div><span class="label">Legal Services</span></a>
+    </div>
+  </main>
+
+  <div class="motto">
+    <h2>If others can, then with God, I must.<br />This pen is my tool, this paper is my battle — and I won't stop until the law bows to clarity.</h2>
+  </div>
+
+  <footer>
+    &copy; 2025 Lion Hunt. Built for the Bar Hunters. Designed for excellence.
+  </footer>
+
+  <!-- 🦁 Floating Chat Button (LEFT) -->
+  <button id="lion-chat-button" class="lion-dancing rounded-full fixed bottom-6 left-6 w-16 h-16 bg-gradient-to-br from-yellow-400 to-yellow-500 shadow-xl text-white text-3xl flex items-center justify-center" title="Chat">
+    <i class="fas fa-lion"></i>
+  </button>
+
+  <!-- 💬 Chat Container (LEFT) -->
+  <div id="lion-chat-container" class="fixed left-6 bottom-24 flex flex-col bg-white border-2 border-yellow-400 rounded-xl shadow-2xl overflow-hidden max-h-0 w-80 transition-[max-height] duration-300">
+    <div class="bg-gradient-to-r from-yellow-400 to-yellow-500 text-white font-bold p-3 text-center flex items-center justify-center gap-2">
+      <i class="fas fa-lion"></i> Lion Hunt Bot
+    </div>
+    <div id="lion-chat-messages" class="flex flex-col gap-2 p-3 overflow-y-auto" style="max-height: 260px;"></div>
+    <div class="flex gap-2 p-3 border-t border-yellow-200">
+      <textarea id="lion-user-input" class="flex-1 border rounded-lg p-2 text-sm" rows="1" placeholder="Type a message..."></textarea>
+      <button id="lion-send-btn" class="px-3 py-2 bg-yellow-400 text-white rounded-lg hover:bg-yellow-500 transition-colors">
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Optional ConnectyCube widget -->
+  <script src="https://unpkg.com/react@18/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/connectycube@4/dist/connectycube.min.js"></script>
+  <script src="https://unpkg.com/@connectycube/chat-widget@latest/dist/index.umd.js"></script>
+  <script>
+    (function(){
+      const chatWidgetContainer = document.createElement('div');
+      chatWidgetContainer.id = 'ConnectyCube_chat-widget';
+      document.body.appendChild(chatWidgetContainer);
+      const props = { appId: 9313, authKey: '1C7B8D6C-7CB7-4B0B-9E50-68E6291E3D84', userId: '45', userName: 'Lion', showOnlineUsersTab: false, splitView: true };
+      if (window.ReactDOM && window.ConnectyCubeChatWidget) {
+        ReactDOM.createRoot(chatWidgetContainer).render(React.createElement(ConnectyCubeChatWidget, props));
+      }
+    })();
+  </script>
+
+  <!-- Side menu -->
+  <script>
+    function toggleMenu(){
+      const menu = document.getElementById('navMenu');
+      menu.classList.toggle('open');
+    }
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll('#navMenu a').forEach(link => {
+        link.addEventListener('click', () => document.getElementById('navMenu').classList.remove('open'));
+      });
+    });
+  </script>
+
+  <!-- Firebase + FCM (requires /firebase-messaging-sw.js at site root) -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+    import { getAnalytics } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-analytics.js";
+    import { getMessaging, getToken, onMessage, isSupported } from "https://www.gstatic.com/firebasejs/12.0.0/firebase-messaging.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyABgKrFpiFqC9gndXaK09MvhAVhZHAGk78",
+      authDomain: "lionhunterwebpush.firebaseapp.com",
+      projectId: "lionhunterwebpush",
+      storageBucket: "lionhunterwebpush.firebasestorage.app",
+      messagingSenderId: "803161144360",
+      appId: "1:803161144360:web:6d64c6c5c275d894a4891d",
+      measurementId: "G-GTJFDE1592"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    try { getAnalytics(app); } catch {}
+
+    if (await isSupported()) {
+      const messaging = (await import("https://www.gstatic.com/firebasejs/12.0.0/firebase-messaging.js")).getMessaging(app);
+
+      const swReg = await navigator.serviceWorker.register("/firebase-messaging-sw.js");
+      const permission = await Notification.requestPermission();
+      if (permission !== "granted") throw new Error("Notification permission not granted.");
+
+      const token = await getToken(messaging, {
+        vapidKey: "BOz1LEINl3DEOVWHBBZl4WLVIWR4mONDH0rmovfIvIOauLkE9_uBgN7U94T3rtdaO9AWyaA_WmA7yP1hnEcx98c",
+        serviceWorkerRegistration: swReg
+      });
+      console.log("🦁 Device FCM Token:", token);
+
+      onMessage(messaging, (payload) => {
+        const n = payload.notification || {};
+        alert((n.title||"Lion Hunt") + "\n" + (n.body||""));
+      });
+    } else {
+      console.warn("FCM is not supported in this browser.");
+    }
+  </script>
+
+  <!-- Simple local chat (dummy reply) -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const btn = document.getElementById('lion-chat-button');
+      const container = document.getElementById('lion-chat-container');
+      const messagesDiv = document.getElementById('lion-chat-messages');
+      const input = document.getElementById('lion-user-input');
+      const sendBtn = document.getElementById('lion-send-btn');
+
+      let messages = JSON.parse(localStorage.getItem('lionChat') || '[]');
+      const saveHistory = () => localStorage.setItem('lionChat', JSON.stringify(messages));
+      const scrollBottom = () => { messagesDiv.scrollTop = messagesDiv.scrollHeight; };
+
+      function appendMsg(content, role) {
+        const msg = document.createElement('div');
+        msg.className = role === 'user'
+          ? 'self-end bg-gradient-to-r from-yellow-400 to-yellow-500 text-white px-3 py-2 rounded-l-lg rounded-br-lg max-w-[85%] whitespace-pre-wrap'
+          : 'self-start bg-gray-100 text-gray-800 px-3 py-2 rounded-r-lg rounded-bl-lg max-w-[85%] whitespace-pre-wrap';
+        msg.textContent = content;
+        messagesDiv.appendChild(msg);
+        scrollBottom();
+      }
+
+      messages.forEach(m => appendMsg(m.content, m.role));
+
+      const toggleChat = () => {
+        const open = container.classList.toggle('open');
+        container.style.maxHeight = open ? '400px' : '0';
+        if (!open) { btn.classList.add('lion-dancing'); btn.classList.remove('lion-stopped'); }
+        else { input.focus(); }
+      };
+
+      btn.addEventListener('click', () => {
+        if (btn.classList.contains('lion-dancing')) {
+          btn.classList.remove('lion-dancing');
+          btn.classList.add('lion-stopped','lion-shake');
+          btn.addEventListener('animationend', () => btn.classList.remove('lion-shake'), { once:true });
+          container.classList.add('open'); container.style.maxHeight = '400px'; input.focus();
+        } else { toggleChat(); }
+      });
+
+      sendBtn.addEventListener('click', async () => {
+        const text = input.value.trim();
+        if (!text) return;
+        messages.push({role:'user', content:text}); saveHistory(); appendMsg(text,'user');
+        input.value=''; sendBtn.disabled = true;
+
+        const aiBubble = document.createElement('div');
+        aiBubble.className = 'self-start bg-gray-100 text-gray-800 px-3 py-2 rounded-r-lg rounded-bl-lg max-w-[85%] whitespace-pre-wrap';
+        messagesDiv.appendChild(aiBubble); scrollBottom();
+
+        setTimeout(() => {
+          const reply = "Roar! 🦁 Service is not available yet — coming soon!";
+          aiBubble.textContent = reply;
+          messages.push({role:'assistant', content:reply}); saveHistory(); sendBtn.disabled = false;
+        }, 400);
+      });
+
+      input.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendBtn.click(); } });
+    });
+  </script>
+
+  <!-- Timetable list + mini date fill -->
+  <script>
+    const WEEK_LINKS = [
+      { label: "Week 1 (Family)",    url: "https://drive.google.com/drive/folders/1p4CqiLEgrcY0m-yCBDDB0zbLBQh5nZia?usp=sharing" },
+      { label: "Week 2 (Civil)",     url: "https://drive.google.com/drive/folders/1KZAbnXqZKGKcyNow_tLrS0bSwDYPrH3l?usp=sharing" },
+      { label: "Week 3 (Corporate)", url: "https://drive.google.com/file/d/EXAMPLE3/preview" },
+      { label: "Week 4 (Criminal)",  url: "https://docs.google.com/document/d/EXAMPLE4/preview" },
+      { label: "Week 5 (Land)",      url: "https://docs.google.com/document/d/EXAMPLE5/preview" }
+    ];
+    const listEl = document.getElementById('timetableList');
+    if (listEl) {
+      WEEK_LINKS.forEach(item => {
+        const row = document.createElement('div');
+        row.className = 'timetable-item';
+        const title = document.createElement('span'); title.textContent = item.label;
+        const open = document.createElement('a'); open.textContent = 'Open'; open.href = item.url; open.target = '_blank'; open.rel = 'noopener';
+        row.appendChild(title); row.appendChild(open); listEl.appendChild(row);
+      });
+    }
+    const btn  = document.getElementById('timetableBtn');
+    const pop  = document.getElementById('timetablePop');
+    const wrap = document.getElementById('timetableWrap');
+    function openPop(){ pop.style.display = 'block'; wrap.setAttribute('aria-expanded','true');
+      document.addEventListener('click', onClickAway, {capture:true}); document.addEventListener('keydown', onEsc); }
+    function closePop(){ pop.style.display = 'none'; wrap.setAttribute('aria-expanded','false');
+      document.removeEventListener('click', onClickAway, {capture:true}); document.removeEventListener('keydown', onEsc); }
+    function onClickAway(e){ if(!wrap.contains(e.target)) closePop(); }
+    function onEsc(e){ if(e.key==='Escape') closePop(); }
+    if (btn) { btn.addEventListener('click', e=>{ e.stopPropagation(); (pop.style.display==='block') ? closePop() : openPop(); }); }
+
+    // Lock login temporarily
+    document.addEventListener('DOMContentLoaded', () => {
+      const loginBtn = document.getElementById('login-hero-btn');
+      loginBtn?.addEventListener('click', (e) => { e.preventDefault(); alert("🔒 Premium services coming soon!"); });
+    });
+
+    // 🗓️ Fill the mini widget date (Today)
+    (function(){
+      const d = new Date();
+      const months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+      const days = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+      document.getElementById('miniDate').textContent = `${months[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`;
+      document.getElementById('miniDow').textContent  = days[d.getDay()];
+    })();
+  </script>
+
+  <!-- 🎞️ Hero slideshow (5s interval, all images full width) -->
+  <script>
+    const HERO_IMAGES = [
+      { src: "https://i.ibb.co/zVxt3D2Y/LDC-LEGAL-COMPANION.jpg", alt: "LDC LEGAL COMPANION" },   // starts first
+      { src: "https://i.postimg.cc/28k9C3Nw/younglawyer.png",      alt: "Young Lawyer" },
+      { src: "https://i.postimg.cc/xdQqJrj9/books.jpg",            alt: "Law books" },
+      { src: "https://i.postimg.cc/bJCvBsxv/lib.jpg",              alt: "Library shelves" }
+    ];
+    (function setupHeroSlideshow(){
+      const img = document.getElementById("heroImg");
+      if(!img) return;
+      HERO_IMAGES.forEach(i => { const p = new Image(); p.src = i.src; });
+      let i = 0; const DURATION = 5000; let timerId;
+      function swap() {
+        i = (i + 1) % HERO_IMAGES.length;
+        img.classList.add("hero-fade-out");
+        const next = HERO_IMAGES[i];
+        const onLoad = () => { img.removeEventListener("load", onLoad); requestAnimationFrame(() => img.classList.remove("hero-fade-out")); };
+        img.addEventListener("load", onLoad);
+        img.alt = next.alt || ""; img.src = next.src;
+      }
+      function start(){ if(!timerId) timerId = setInterval(swap, DURATION); }
+      function stop(){ clearInterval(timerId); timerId = null; }
+      document.addEventListener("visibilitychange", () => document.hidden ? stop() : start());
+      if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) { return; }
+      start();
+    })();
+  </script>
+
+  <!-- 📅 Mini calendar: today's events with Meet buttons (API if available; else iframe fallback) -->
+  <script>
+    (async function loadTodaysEvents(){
+      // ✅ Fill in your Google API key to enable list+Meet buttons.
+      //    Make sure the calendar is public or the API key can access it.
+      const API_KEY = ""; // e.g. "AIza..."; leave blank to use iframe fallback
+      const CAL_ID  = "lionhunter920@gmail.com";
+      const TIMEZONE = "Africa/Kampala";
+
+      const eventsBox = document.getElementById('miniEvents');
+
+      function setStatus(text){
+        eventsBox.innerHTML = `<div class="ev"><span class="ev-time">—</span><span class="ev-title">${text}</span></div>`;
+      }
+
+      function fmtTime(obj){
+        if (obj?.date) return "All day";
+        const dt = new Date(obj?.dateTime || obj);
+        return new Intl.DateTimeFormat('en-US', { hour:'numeric', minute:'2-digit', hour12:true, timeZone: TIMEZONE }).format(dt);
+      }
+
+      function findMeetLink(ev){
+        if (ev.hangoutLink) return ev.hangoutLink;
+        const fromConf = ev.conferenceData?.entryPoints?.find(p => p.entryPointType === 'video' && /meet\.google\.com/i.test(p.uri));
+        if (fromConf) return fromConf.uri;
+        const blob = [ev.description||'', ev.location||''].join(' ');
+        const m = blob.match(/https?:\/\/meet\.google\.com\/[^\s"'>)]+/i);
+        return m ? m[0] : null;
+      }
+
+      if (API_KEY && !API_KEY.startsWith("YOUR_")) {
+        try{
+          // Build today's window in Kampala time (00:00–24:00)
+          const now = new Date();
+          const partsToday = new Intl.DateTimeFormat('en-CA',{ timeZone: TIMEZONE, year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(now);
+          const get = t => partsToday.find(p => p.type===t).value;
+          const y = +get('year'), m = +get('month'), d = +get('day');
+          const start = new Date(Date.UTC(y, m-1, d, 0, 0, 0));
+          const end   = new Date(Date.UTC(y, m-1, d+1, 0, 0, 0));
+
+          const params = new URLSearchParams({
+            key: API_KEY,
+            singleEvents: "true",
+            orderBy: "startTime",
+            timeMin: start.toISOString(),
+            timeMax: end.toISOString(),
+            timeZone: TIMEZONE,
+            showDeleted: "false",
+            maxResults: "12",
+          });
+
+          const url = `https://www.googleapis.com/calendar/v3/calendars/${encodeURIComponent(CAL_ID)}/events?${params.toString()}`;
+          const resp = await fetch(url);
+          if(!resp.ok) throw new Error(await resp.text());
+          const data = await resp.json();
+          const events = (data.items || []).filter(e => e.status !== "cancelled");
+
+          if (!events.length){
+            setStatus("No events scheduled today.");
+            return;
+          }
+
+          const html = events.slice(0,8).map(e => {
+            const s = e.start || {}, ed = e.end || {};
+            const when  = s.date ? "All day" : `${fmtTime(s)}–${fmtTime(ed)}`;
+            const title = e.summary || "(No title)";
+            const meet  = findMeetLink(e);
+            const act   = meet ? `<span class="ev-actions"><a class="btn meet" href="${meet}" target="_blank" rel="noopener">Join Meet</a></span>` : "";
+            return `<div class="ev">
+                      <span class="ev-time">${when}</span>
+                      <span class="ev-title">${title}</span>
+                      ${act}
+                    </div>`;
+          }).join("");
+
+          eventsBox.innerHTML = html;
+          return;
+        }catch(err){
+          console.warn("Mini calendar API failed; fallback to iframe agenda.", err);
+        }
+      }
+
+      // 🔁 Fallback: small embedded DAY agenda locked to today in Africa/Kampala
+      function ymdInTZ(tz, date){
+        const parts = new Intl.DateTimeFormat('en-CA',{ timeZone: tz, year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(date);
+        const get = t => parts.find(p => p.type === t).value;
+        return { y: +get('year'), m: +get('month'), d: +get('day') };
+      }
+      function addDaysUTC(y,m,d,days){
+        const dt = new Date(Date.UTC(y, m-1, d));
+        dt.setUTCDate(dt.getUTCDate()+days);
+        return { y: dt.getUTCFullYear(), m: dt.getUTCMonth()+1, d: dt.getUTCDate() };
+      }
+      function yyyymmdd(obj){
+        const mm = String(obj.m).padStart(2,'0');
+        const dd = String(obj.d).padStart(2,'0');
+        return `${obj.y}${mm}${dd}`;
+      }
+
+      const todayParts = ymdInTZ(TIMEZONE, new Date());
+      const tomorrow   = addDaysUTC(todayParts.y, todayParts.m, todayParts.d, 1);
+      const startStr   = yyyymmdd(todayParts);
+      const endStr     = yyyymmdd(tomorrow);
+
+      const embedParams = new URLSearchParams({
+        src: CAL_ID,
+        ctz: TIMEZONE,
+        mode: "AGENDA",
+        dates: `${startStr}/${endStr}`,
+        showTitle: "0",
+        showNav: "0",
+        showDate: "0",
+        showPrint: "0",
+        showTabs: "0",
+        showCalendars: "0",
+        showTz: "0",
+        wkst: "1",
+        bgcolor: "#ffffff"
+      });
+
+      const iframe = document.createElement('iframe');
+      iframe.className = 'mini-agenda';
+      iframe.loading = 'lazy';
+      iframe.title = 'Today's agenda';
+      iframe.referrerPolicy = 'no-referrer-when-downgrade';
+      iframe.src = `https://calendar.google.com/calendar/embed?${embedParams.toString()}`;
+
+      eventsBox.replaceWith(iframe);
+    })();
+  </script>
+
+  <!-- 🔒 Gate certain links until 1 Sep 2025 -->
+  <script id="sept-gate-no-badges">
+  (function(){
+    const RELEASE_ISO = '2025-09-01T00:00:00+03:00';
+    const targets = [
+      { rx: /(^|\/)(workshop|workshops)(\.html)?([?#]|$)/i,              name: 'Workshops' },
+      { rx: /(^|\/)documents?(\.html)?([?#]|$)/i,                        name: 'Documents' },
+      { rx: /(^|\/)exams?(\.html)?([?#]|$)/i,                            name: 'Exams' },
+      { rx: /(^|\/)oral([-_ ]?exams?)?(\.html)?([?#]|$)/i,               name: 'Oral Exams' },
+      { rx: /(^|\/)category[-_ ]?b(\.html)?([?#]|$)/i,                   name: 'Category B' },
+      { rx: /(^|\/)trial[-_ ]?advocacy(\.html)?([?#]|$)/i,               name: 'Trial Advocacy' },
+      { rx: /(^|\/)audio(s|apps)?(\.html)?([?#]|$)/i,                    name: 'Audio' }
+    ];
+    function nowInKampala(){ return new Date(new Date().toLocaleString('en-US', { timeZone: 'Africa/Kampala' })); }
+    function beforeRelease(){ return nowInKampala() < new Date(RELEASE_ISO); }
+    function releaseText(){ return '1 September 2025 (Africa/Kampala)'; }
+    function shouldCheck(href){
+      if (!href) return false;
+      if (href.startsWith('#') || href.startsWith('mailto:')) return false;
+      if (/^https?:\/\//i.test(href)) return false;
+      return true;
+    }
+    function toast(msg){
+      let box = document.getElementById('lh-toast-box');
+      if (!box){
+        box = document.createElement('div');
+        box.id = 'lh-toast-box';
+        Object.assign(box.style, { position:'fixed', top:'14px', right:'14px', zIndex:'9999', display:'flex', flexDirection:'column', gap:'8px' });
+        document.body.appendChild(box);
+      }
+      const t = document.createElement('div');
+      Object.assign(t.style, {
+        background:'#111827', color:'#f8fafc', border:'1px solid #334155',
+        padding:'10px 12px', borderRadius:'10px', boxShadow:'0 10px 22px rgba(0,0,0,.25)',
+        font:'600 12.5px system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif',
+        maxWidth:'320px', opacity:'1', transition:'opacity .3s'
+      });
+      t.textContent = msg; box.appendChild(t);
+      setTimeout(()=>{ t.style.opacity='0'; setTimeout(()=>t.remove(), 300); }, 2600);
+    }
+    function intercept(ev, name){ ev.preventDefault(); toast(`"${name}" is under review and will be ready by ${releaseText()}.`); }
+    function hook(){
+      if (!beforeRelease()) return;
+      document.querySelectorAll('a[href]').forEach(a=>{
+        if (a.__lhGate) return;
+        const href = a.getAttribute('href');
+        if (!shouldCheck(href)) return;
+        const match = targets.find(t => t.rx.test(href));
+        if (match){ a.__lhGate = true; a.addEventListener('click', (ev)=>intercept(ev, match.name)); }
+      });
+    }
+    document.addEventListener('DOMContentLoaded', hook);
+    const mo = new MutationObserver(hook);
+    mo.observe(document.documentElement, { childList:true, subtree:true });
+    if (beforeRelease()){
+      const ms = new Date(RELEASE_ISO) - nowInKampala();
+      if (ms > 0 && ms < 0x7fffffff) setTimeout(()=>location.reload(), ms);
+    }
+  })();
+  </script>
+
+</body>
+</html>
